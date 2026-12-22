@@ -10,6 +10,13 @@
 </defs>
 <rect width="1200" height="190" fill="url(#bg)"/><rect width="1200" height="190" fill="url(#grid)"/>
 <ellipse cx="590" cy="92" rx="350" ry="145" fill="url(#halo)"/>
+<g fill="#c6a15b" opacity=".22">
+<path d="M830 40l16-8 12 5 7 14-10 8-4 16-13 5-8-12-16-2-4-12 10-9zM890 82l18-8 13 8-3 16-12 8-17-7zM950 44l18-5 14 12-8 13-19-2zM1000 92l14-7 17 9-4 14-20 4zM780 104l13-9 13 6-4 15-15 3z"/>
+</g>
+<g fill="none" stroke="#c6a15b" opacity=".25">
+<circle cx="150" cy="92" r="58"/><circle cx="150" cy="92" r="43" stroke-dasharray="3 7"/><path d="M150 20V164M78 92H222M99 41L201 143M201 41L99 143"/>
+<circle cx="1050" cy="92" r="58"/><circle cx="1050" cy="92" r="43" stroke-dasharray="3 7"/><path d="M1050 20V164M978 92H1122M999 41L1101 143M1101 41L999 143"/>
+</g>
 <g fill="none" stroke="#c6a15b" stroke-opacity=".45"><path d="M0 18H270L300 5H520M680 5H900L930 18H1200"/><path d="M0 170H260L285 184H520M680 184H915L940 170H1200"/><circle cx="600" cy="92" r="76"/><circle cx="600" cy="92" r="91" stroke-dasharray="2 8"/></g>
 <g fill="#c6a15b" opacity=".25" font-family="monospace" font-size="11"><text x="42" y="36">THREAT INTELLIGENCE</text><text x="42" y="57">RED TEAM OPERATIONS</text><text x="42" y="78">CYBER RESEARCH</text><text x="42" y="99">SECURITY AUTOMATION</text><text x="1030" y="54">BUILD</text><text x="1030" y="76">ANALYSE</text><text x="1030" y="98">DEFEND</text></g>
 <g transform="translate(600 98)">
@@ -23,6 +30,7 @@
  <text x="600" y="79" fill="url(#gold)" font-size="58" font-weight="700" letter-spacing="1">rootsom</text>
  <text x="600" y="116" fill="#e0c58a" font-family="monospace" font-size="13" letter-spacing="5">RESEARCH  •  EXPLOIT  •  SECURE</text>
 </g>
+<g fill="none" stroke="#e0c58a" stroke-opacity=".5" stroke-width=".8"><path d="M20 28h34m-34 0v16M1180 28h-34m34 0v16M20 162h34m-34 0v-16M1180 162h-34m34 0v-16"/></g>
 <g fill="none" stroke="url(#gold)" stroke-width="1.4"><path d="M300 130H450L465 145H735L750 130H900"/><path d="M0 150H185L205 165H285M915 165H995L1015 150H1200"/></g>
 <g fill="#c6a15b" opacity=".28" font-family="monospace" font-size="8"><text x="38" y="148">OSINT // APT ANALYSIS // ADVERSARY EMULATION</text><text x="948" y="148">SIGNAL / TRACE / RESPONSE</text></g>
 </svg>
